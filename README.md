@@ -2,6 +2,10 @@
 
 A two-player multiplayer guessing game where personal questions bring friends closer and every correct answer reveals a hidden picture.
 
+## 🌐 Live Demo
+
+[Play Connect The Dots](https://connecting-the-dots-ywxw.onrender.com/)
+
 ## 🎮 About the Project
 
 Connect The Dots is a browser-based multiplayer game designed for two players.
