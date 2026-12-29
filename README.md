@@ -1,24 +1,101 @@
-# Connect The Dots
+# Connect The Dots 🎯
 
-A two-player personal guessing game built with HTML, CSS, JavaScript, Flask, SQLite and Flask-SocketIO. The host creates personal questions and uploads a hidden picture. The guest joins with a room code and guesses the answers; correct answers progressively reveal the picture.
+A two-player multiplayer guessing game where personal questions bring friends closer and every correct answer reveals a hidden picture.
 
-## Requirements
-- Python 3.10+
-- pip
+## 🎮 About the Project
 
-## Run locally
-1. Open a terminal in the project root.
-2. Create and activate a virtual environment:
-   - Windows: `py -m venv .venv` then `.venv\Scripts\activate`
-   - macOS/Linux: `python3 -m venv .venv` then `source .venv/bin/activate`
-3. Install dependencies: `pip install -r backend/requirements.txt`
-4. Start the server: `python backend/app.py`
-5. Open `http://127.0.0.1:5000`.
+Connect The Dots is a browser-based multiplayer game designed for two players.
 
-For two devices on the same Wi-Fi, run the server on a computer reachable on the local network and open `http://YOUR-COMPUTER-LAN-IP:5000` on the second device. Both devices must use the same server address. Internet deployment needs HTTPS, a production server, persistent storage and a configured SECRET_KEY.
+The host creates personal questions, sets the correct answers, and uploads a hidden picture. The second player joins using a unique room code and tries to guess the answers.
 
-## Notes
-- Difficulty selects 3, 5 or 7 custom questions.
-- Each question has one correct answer and three wrong options.
-- Image uploads are limited to 8 MB and PNG/JPG/WEBP.
-- This is a student-project MVP, not a production-secure service.
+With every correct guess, a part of the hidden picture is revealed!
+
+## ✨ Features
+
+- Two-player multiplayer gameplay
+- Create and join rooms using unique room codes
+- Custom personal questions and answer options
+- Randomized multiple-choice options
+- Three difficulty levels: Easy, Medium and Hard
+- Hidden picture reveal system
+- Live multiplayer updates
+- Score tracking and results screen
+
+## 🛠️ Technologies Used
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Backend**
+- Python
+- Flask
+- Flask-SocketIO
+- SQLite
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sakshamgoel0837/Connecting-The-Dots.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd Connecting-The-Dots
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the virtual environment
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r backend/requirements.txt
+```
+
+### 6. Run the application
+
+```bash
+python backend/app.py
+```
+
+### 7. Open the game
+
+Visit:
+
+http://127.0.0.1:5000
+
+## 🎯 How to Play
+
+1. One player creates a room.
+2. The host enters personal questions and correct answers.
+3. The host uploads a hidden picture.
+4. The second player joins using the room code.
+5. The guest answers the multiple-choice questions.
+6. Correct answers progressively reveal the hidden picture.
+7. Both players can see the game progress.
+
+## 👨‍💻 Developer
+
+**Saksham Goel**
+
+GitHub: [@sakshamgoel0837](https://github.com/sakshamgoel0837)
+
+---
+
+*Built as a multiplayer web development project.*
