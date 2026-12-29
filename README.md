@@ -99,3 +99,16 @@ GitHub: [@sakshamgoel0837](https://github.com/sakshamgoel0837)
 ---
 
 *Built as a multiplayer web development project.*
+## 📸 Screenshots
+
+### Home Screen
+![Home Screen](home.png)
+
+### Create Room
+![Create Room](create-room.png)
+
+### Gameplay
+![Gameplay](gameplay.png)
+
+### Results
+![Results](results.png)
